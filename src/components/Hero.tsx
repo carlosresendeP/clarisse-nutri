@@ -67,7 +67,7 @@ export function Hero() {
                                 initial={{ y: 20, opacity: 0 }}
                                 animate={{ y: 0, opacity: 1 }}
                                 transition={{ delay: 1, duration: 0.5 }}
-                                className="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl flex items-center gap-4 max-w-xs"
+                                className="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl items-center hidden gap-4 max-w-xs lg:flex"
                             >
                                 <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold">
                                     10+
